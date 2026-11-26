@@ -9,7 +9,36 @@ body {
   flex-direction: column;
   min-height: 100vh;
   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-  background: url('../Other/Bubble2.png') center / cover no-repeat;
+  background: url('../Other/Bubble2.png') center / cover no-repeat fixed;
+}
+
+.darkmode {
+  background-image: url('../Other/bubbledark.png');
+  color: #dacefc;
+}
+
+.darkmode .home-hero,
+.darkmode .home-cards,
+.darkmode .home-card
+.darkmode .home-more {
+  background: rgba(34, 24, 45, 0.82);
+}
+
+.darkmode .home-hero h1,
+.darkmode .home-hero p,
+.darkmode .hero-copy p,
+.darkmode .home-card p,
+.darkmode .home-card h2,
+.darkmode .home-more p,
+.darkmode .home-more h2
+.darkmode .hero-copy h1 {
+  color: #dacefc;
+}
+
+.darkmode .home-cards a,
+.darkmode .home-cards
+ {
+  color: #dacefc;
 }
 
 .site-header {
@@ -79,6 +108,7 @@ body {
   text-decoration: none;
   font-size: 18px;
   transition: color 0.25s ease, background-color 0.25s ease;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 .btn::before {

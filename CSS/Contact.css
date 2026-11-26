@@ -7,11 +7,31 @@ body {
   display: flex;
   flex-direction: column;
   font-family: cambria, cochin, georgia, times, 'times new roman', serif;
-  background-image: url('../Other/Bubble2.png');
-  background-position: center;
-  background-repeat: no-repeat;
+  background: url('../Other/Bubble2.png') center / cover no-repeat fixed;
   min-height: 100vh;
-  background-size: cover;
+}
+
+.darkmode {
+  background-image: url('../Other/bubbledark.png');
+  color:#dacefc;
+}
+
+.darkmode .contact-hero,
+.darkmode .contact-links,
+.darkmode .contact-form {
+  background: rgba(34, 24, 45, 0.82);
+}
+
+.darkmode h2,
+.darkmode p,
+.darkmode .contact-links th,
+.darkmode .contact-links td {
+  color: #dacefc;
+}
+
+.darkmode .contact-links a,
+.darkmode .contact-links .heart {
+  color: #dacefc;
 }
 
 h1 {
@@ -150,6 +170,7 @@ input::placeholder {
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 .btn::before {

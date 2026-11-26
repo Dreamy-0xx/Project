@@ -7,11 +7,36 @@ body {
   display: flex;
   flex-direction: column;
   font-family: cambria, cochin, georgia, times, 'times new roman', serif;
-  background-image: url('../Other/Bubble2.png');
-  background-position: center;
-  background-repeat: no-repeat;
+  background: url('../Other/Bubble2.png') center / cover no-repeat fixed;
   min-height: 100vh;
-  background-size: cover;
+}
+
+.darkmode {
+  background-image: url('../Other/bubbledark.png');
+  color: #dacefc;
+}
+
+.darkmode .cv-hero,
+.darkmode .cv-section {
+  background: rgba(34, 24, 45, 0.82);
+}
+
+.darkmode .cv-hero h1,
+.darkmode .cv-hero p,
+.darkmode .cv-hero h2,
+.darkmode .cv-section p,
+.darkmode .cv-section h2,
+.darkmode .cv-section h3,
+.darkmode .cv-list h2,
+.darkmode .cv-list li,
+.darkmode .cv-action .btn {
+  color: #dacefc;
+}
+
+.darkmode .home-cards a,
+.darkmode .home-cards
+ {
+  color: #dacefc;
 }
 
 h1 {
@@ -76,6 +101,7 @@ p {
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 .btn::before {

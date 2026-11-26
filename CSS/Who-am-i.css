@@ -7,11 +7,35 @@ body {
   display: flex;
   flex-direction: column;
  font-family: cambria, cochin, georgia, times, 'times new roman', serif;
-  background-image: url('../Other/Bubble2.png');
-  background-position: center;
-  background-repeat: no-repeat;
+ background: url('../Other/Bubble2.png') center / cover no-repeat fixed;
   min-height: 100vh;
-  background-size: cover;
+}
+
+.darkmode {
+  background-image: url('../Other/bubbledark.png');
+  color: #dacefc;
+}
+
+.darkmode .whoami-hero,
+.darkmode .whoami-hobbies,
+.darkmode .whoami-FAQ {
+  background: rgba(34, 24, 45, 0.82);
+}
+
+.darkmode .whoami-hero h1,
+.darkmode .whoami-hero p,
+.darkmode .whoami-hobbies p,
+.darkmode .whoami-hobbies h2,
+.darkmode .whoami-FAQ p,
+.darkmode .whoami-FAQ h2
+.darkmode .blockquote {
+  color: #dacefc;
+}
+
+.darkmode .home-cards a,
+.darkmode .home-cards
+ {
+  color: #dacefc;
 }
 
 h1 {
@@ -100,6 +124,7 @@ ol {
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 .btn::before {
