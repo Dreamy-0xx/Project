@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <link rel="stylesheet" href="../CSS/Index.css">
-      <script src="../JavaScript/Test.js" defer></script>
+      <script src="../JavaScript/Index.js" defer></script>
   </head>
 
   <body>
@@ -29,7 +29,7 @@
       <div class="music-header">
         <p>Now playing: NF - Happy</p>
         <div class="audio-player">
-          <audio src="../Other/NF - HAPPY (Lyrics).mp3" controls></audio>
+          <audio src="../Other/NF - HAPPY (Lyrics).mp3" id="audio" controls></audio>
         </div>
       </div>
     </header>
@@ -98,5 +98,18 @@
       <p>♡ Last updated: 19-9-26 ♡</p><br>
       <p>Crafted with care</p>
     </footer>
+
+    <dialog class="cookie-dialog" id="cookie-dialog">
+      <form id="cookie-form">
+        <h2 id="cookie-title">Do you accept cookies?</h2>
+        <p id="cookie-description">This website uses cookies to enhance your experience, please input your name.</p>
+        <label for="cookie-name">Name *</label>
+        <input id="cookie-name" name="name" type="text"required>
+        <div class="cookie-actions">
+          <button class="cookie-save" type="submit">Accept</button>
+          <button class="cookie-skip" id="cookie-skip" type="button">No thanks!</button>
+        </div>
+      </form>
+    </dialog>
   </body>
 </html>
