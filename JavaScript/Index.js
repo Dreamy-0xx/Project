@@ -96,3 +96,31 @@ function greeting() {
     heading.textContent = message;
 }
 greeting();
+
+const menuToggle = document.querySelector(".menu-toggle");
+const siteNavigation = document.getElementById("site-navigation");
+
+if (menuToggle && siteNavigation) {
+  const closeMenu = function() {
+    menuToggle.classList.remove("is-open");
+    siteNavigation.classList.remove("is-open");
+  };
+
+  menuToggle.addEventListener("click", function() {
+    const isOpen = menuToggle.classList.toggle("is-open");
+    siteNavigation.classList.toggle("is-open", isOpen);
+  });
+
+  siteNavigation.addEventListener("click", function(event) {
+    if (event.target.closest("a")) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape" && menuToggle.classList.contains("is-open")) {
+      closeMenu();
+      menuToggle.focus();
+    }
+  });
+}

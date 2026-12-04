@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <link rel="stylesheet" href="../CSS/Index.css">
-      <script src="../JavaScript/Index.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="../JavaScript/Index.js" defer></script>
   </head>
 
   <body>
@@ -15,12 +16,16 @@
           <img src="../Other/rezepfp.jpg" alt="Irene home">
         </a>
 
-        <nav>
-          <a href="../HTML/Index.html" class="btn" id="home-btn">Home</a>
-          <a href="../HTML/Who-am-i.html" class="btn" id="about-btn">About Me</a>
-          <a href="../HTML/CV.html" class="btn" id="CV-btn">CV</a>
-          <a href="../HTML/Contact.html" class="btn" id="contact-btn">Contact</a>
-          <button onclick="darkMode()" class="btn" id="darkmode-btn">Dark Mode</button>
+        <button class="menu-toggle" type="button">
+          <i class="fa-solid fa-bars fa-beat animated-hover menu-icon menu-icon-open" style="color: #a882c9;"></i>
+          <i class="fa-solid fa-xmark fa-beat animated-hover menu-icon menu-icon-close" style="color: #a882c9;"></i>        </button>
+
+        <nav id="site-navigation">
+          <a href="../HTML/Index.html" class="btn" id="home-btn"><i class="fa-solid fa-house" style="color: #a882c9;"></i> Home</a>
+          <a href="../HTML/Who-am-i.html" class="btn" id="about-btn"><i class="fa-solid fa-user" style="color: #a882c9;"></i> About Me</a>
+          <a href="../HTML/CV.html" class="btn" id="CV-btn"><i class="fa-solid fa-file-alt" style="color: #a882c9;"></i> CV</a>
+          <a href="../HTML/Contact.html" class="btn" id="contact-btn"><i class="fa-solid fa-envelope" style="color: #a882c9;"></i> Contact</a>
+          <button onclick="darkMode()" class="btn" id="darkmode-btn"><i class="fa-solid fa-moon" style="color: #a882c9;"></i> Dark Mode</button>
         </nav>
       </div>
 
