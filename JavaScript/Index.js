@@ -124,3 +124,27 @@ if (menuToggle && siteNavigation) {
     }
   });
 }
+let targetDate = new Date("Dec 18, 2026 12:00:00").getTime();
+
+function formatCountdown(seconds) {
+const days = Math.floor(seconds / 86400);
+const hours = Math.floor((seconds % 86400) / 3600);
+const minutes = Math.floor((seconds % 3600) / 60);
+const remainingSeconds = seconds % 60;
+
+return `${days}d ${hours}h ${minutes}m ${remainingSeconds}s`;
+}
+
+function startCountdown(elementId, targetDate) {
+  let element = document.getElementById(elementId);
+
+  const updateCountdown = function() {
+    let seconds = Math.floor((targetDate - new Date().getTime()) / 1000);
+    element.textContent = formatCountdown(seconds);
+  };
+
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+}
+
+startCountdown("countdown-timer", targetDate);
